@@ -8,7 +8,7 @@ Unlike standard git-diff tools which rely on strict line numbers or rigid contex
 
 Single File Architecture: The entire application lives in Differ.html. Zero dependencies to install.
 
-AI Integration: Built-in support for Google Gemini, OpenAI, Anthropic Claude, xAI (Grok), and Local Ollama models.
+AI Integration: Built-in support for your AI provider, a model API or local models.
 
 Monolith Ready: Virtualized rendering engine handles 10,000+ line files without freezing the browser.
 
@@ -111,7 +111,7 @@ Note: For single-file usage on desktop without a server, simply use Chrome's "Mo
 
 
 Editor's note:
-Specififcally for Gemini I had to generate a patch canvas so it automatically knows how to output the patches because the code says so:
+For one model API I had to generate a patch canvas so it automatically knows how to output the patches because the code says so:
 --------------------------
 <!DOCTYPE html>
 <html lang="en">
