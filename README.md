@@ -1,3 +1,5 @@
+Differ is retired. Coding agents now edit files directly, so there is no need to paste patches in. The code stays up to read.
+
 Differ V3.0 | The Committed Patcher
 
 Differ is a high-performance, token saving, browser-based utility designed for surgically patching monolithic codebases and facilitating AI-assisted development workflows.
